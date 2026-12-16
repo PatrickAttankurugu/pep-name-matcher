@@ -1,0 +1,31 @@
+{
+  "entities_raw": 43059,
+  "names_raw": 78740,
+  "names_dropped_fold_duplicate": 4796,
+  "names_dropped_filter": 458,
+  "entities_kept": 43036,
+  "namesake_negatives_dropped": 237,
+  "entities_train": 30192,
+  "entities_val": 6494,
+  "entities_test": 6350,
+  "pairs_total": 103155,
+  "pairs_train": 74468,
+  "pairs_train_positive": 30946,
+  "pairs_val": 14559,
+  "pairs_val_positive": 6597,
+  "pairs_test": 14128,
+  "pairs_test_positive": 6437,
+  "pairs_by_kind": {
+    "random": 43980,
+    "wd_alias": 33118,
+    "hard_given": 5065,
+    "hard_block": 5065,
+    "hard_surname": 5065,
+    "aug_title": 2588,
+    "aug_initials": 2562,
+    "aug_reorder": 2418,
+    "aug_typo": 2306,
+    "aug_drop_middle": 988
+  },
+  "entities_with_2plus_names": 17132
+}
