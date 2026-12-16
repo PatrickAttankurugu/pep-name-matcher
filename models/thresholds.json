@@ -31,5 +31,7 @@
     "honorific_mismatch",
     "token_subset"
   ],
-  "lightgbm_best_iteration": 439
+  "lightgbm_best_iteration": 439,
+  "embedding_finetuned": 0.7279,
+  "stacked_lgbm_embedding": 0.5078
 }

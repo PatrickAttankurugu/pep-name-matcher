@@ -73,6 +73,7 @@ validation and frozen before the test was scored.
 | AfricaPEP baseline, tuned threshold | 0.662 | 0.842 | 0.869 | 0.855 | 0.918 |
 | Logistic regression | 0.353 | 0.963 | 0.919 | 0.941 | 0.977 |
 | LightGBM | 0.385 | 0.972 | 0.939 | 0.955 | 0.988 |
+| MiniLM-L6-v2 fine-tuned, cosine | 0.728 | 0.925 | 0.912 | 0.919 | 0.973 |
 
 Full table, including the embedding models, and the per-kind breakdown are in
 the repository README and `reports/metrics.json`.
